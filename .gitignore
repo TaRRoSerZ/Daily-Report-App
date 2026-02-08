@@ -1,0 +1,23 @@
+# IDEs
+.idea/
+.vscode/
+*.swp
+
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Build outputs
+.next/
+dist/
+build/
+
+# Environment & Database
+.env
+*.db
+*.db-journal
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
